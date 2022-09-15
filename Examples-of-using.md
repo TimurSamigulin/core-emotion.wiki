@@ -1,5 +1,5 @@
 ## Example /psycho_text_analyze
-Demonstration of requests to the module API (/psycho_text_analyze). We send a message with the text: “Привет, настроение не очень, я заболел”.
+Demonstration of requests to the software API (/psycho_text_analyze). We send a message with the text: “Привет, настроение не очень, я заболел”.
 
 ![image](https://user-images.githubusercontent.com/47005114/188860955-b641db69-d721-433c-a2ad-03432289b4d6.png)
 
