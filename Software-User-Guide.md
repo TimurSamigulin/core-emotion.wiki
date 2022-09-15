@@ -30,7 +30,7 @@ If there are errors with the launch of Redis, mongodb, etc., you need to check f
 
     sudo cp .env.example .env
 
-If you need to install dependencies for an existing module (microservice), then you need to use the command
+If you need to install dependencies for an existing software, then you need to use the command
 
     pip install -r requirements.txt --extra-index-url http://pypi:zURsnxpa7uge5w4F@5.53.125.17:8080 --trusted-host 5.53.125.17
 
