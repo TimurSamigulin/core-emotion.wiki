@@ -1,3 +1,4 @@
+# Description of the project structure
 ## General scheme of the project
 ### Structural scheme
 ![image](https://user-images.githubusercontent.com/47005114/188856666-e862c212-0066-4b20-ac92-ccc5deb5b592.png)
