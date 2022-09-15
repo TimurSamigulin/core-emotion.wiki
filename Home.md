@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/47005114/188856666-e862c212-0066-4b20-ac92-ccc5deb5b592.png)
 
 ### Description
-This scheme contains a schematic, abstract representation of the relationship of module elements.
+This scheme contains a schematic, abstract representation of the relationship of software elements.
 
 * **EmotionRoutes** contains routes for working with the software.
 * **PsychoAnalyze** - contains the logic for processing and analyzing the incoming message.
