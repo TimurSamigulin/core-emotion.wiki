@@ -1,4 +1,4 @@
-To run these services, you need:
+To run these software, you need:
 
 install on the system have Docker and the Docker-Compose utility.
 
