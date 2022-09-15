@@ -10,9 +10,9 @@ In case of problems with Docker-Compose installed via the system's package manag
 
     pip install docker-compose
 
-In order to run the module locally, you need:
+In order to run the software locally, you need:
 
-If the module was cloned from the repository, you need to create a virtual environment
+If the software was cloned from the repository, you need to create a virtual environment
 
     python3.9 -m venv .venv
 
@@ -22,7 +22,7 @@ Activate Python virtual environment
 
     source .venv/bin/activate
 
-Run module
+Run software
 
     python -m app
 
